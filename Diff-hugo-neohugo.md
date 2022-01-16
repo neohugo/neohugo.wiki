@@ -6,6 +6,7 @@
 - [ci: gofmt to gofumpt](https://github.com/neohugo/neohugo/pull/26)
 - [Fix/custom render hooks(AMP format)](https://github.com/neohugo/neohugo/pull/11)
 - [Docker Extra(contains nodejs, mozjpeg, webp, )](https://github.com/neohugo/neohugo/pull/62/files)
+- [remove legal comment if minify]https://github.com/neohugo/neohugo/pull/94
 
 ## Docker URL/Tags can be found here:
 - https://github.com/neohugo/neohugo/pkgs/container/neohugo
